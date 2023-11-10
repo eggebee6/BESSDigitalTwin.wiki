@@ -1,4 +1,4 @@
-# Cyber-Physical Digital Twins
+## Cyber-Physical Digital Twins
 Cyber-physical digital twins are a framework for designing **autonomous**, **secure**, and **decentralized** control of a cyber-physical system.  Cyber-physical digital twins are the bridge between the real world and the cyber realm.  A digital twin does four main things:
 * Interacts with the real world
 * Digitally models the real world
