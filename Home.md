@@ -1,1 +1,2 @@
-Welcome to the BESSDigitalTwin wiki!
+# Introduction
+**Cyber** and **Physical**: the twins of cyber-physical systems!  Check out the the [cyber-physical digital twins](https://github.com/eggebee6/BESSDigitalTwin/wiki/Cyber%E2%80%90Physical-Digital-Twins) wiki page to get started.
